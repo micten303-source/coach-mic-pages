@@ -1,0 +1,13 @@
+{
+  "name": "coachmic-instagram",
+  "private": true,
+  "type": "module",
+  "description": "Coach Mic – Instagram-Content-Generator",
+  "scripts": {
+    "render": "node tools/render.mjs",
+    "render:feed": "node tools/render.mjs feed",
+    "render:reels": "node tools/render.mjs reels",
+    "render:profile": "node tools/render.mjs profile"
+  },
+  "dependencies": { "playwright": "^1.49.0" }
+}

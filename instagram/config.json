@@ -1,0 +1,18 @@
+{
+  "handle": "@coachmic.fussball",
+  "brand": "COACH MIC",
+  "claim": "Praxis statt Theorie",
+  "linkInBio": "https://micten303-source.github.io/coach-mic-pages/links.html",
+  "colors": {
+    "bg": "#080c0a",
+    "panel": "#0f1b14",
+    "panel2": "#1c3421",
+    "accent": "#a4d869",
+    "text": "#ffffff",
+    "muted": "#9fb3a6",
+    "teamB": "#ffffff",
+    "neutral": "#f2c14e",
+    "line": "#3b5530"
+  },
+  "startDate": "2027-01-04"
+}

@@ -1,0 +1,397 @@
+{
+  "posts": [
+    {
+      "id": "001-start-hier",
+      "date": "2027-01-04", "time": "08:00",
+      "title": "Start hier – worum es bei Coach Mic geht (anpinnen)",
+      "pillar": "Marke",
+      "slides": [
+        { "kind": "cover", "kicker": "Start hier", "title": "Praxis statt\n*Theorie.*", "sub": "Für Jugend- und Amateurtrainer, die keine Lust mehr auf Floskeln haben." },
+        { "kind": "list", "title": "Was du hier\nbekommst", "numbered": false, "items": [
+          "Übungen mit Diagramm – direkt fürs nächste Training",
+          "Coaching-Sätze, die bei Kindern und Jugendlichen ankommen",
+          "Klartext zu Eltern, Spielzeit und Mannschaftsführung",
+          "Kein Motivationsgerede. Nur, was auf dem Platz funktioniert."
+        ] },
+        { "kind": "text", "title": "Wer hier\nschreibt", "body": [
+          "Ein Jugendtrainer aus dem Vereinsalltag. Kein Ex-Profi, kein Lehrbuch-Coach.",
+          "Mit der U19 von der Kreisleistungsklasse bis in die Bezirksliga – nach sechs Jahren Entwicklungsarbeit.",
+          "Alles, was du hier liest, wurde auf echten Plätzen ausprobiert."
+        ] },
+        { "kind": "list", "title": "Jede Woche\nhier", "numbered": false, "fs": 36, "items": [
+          "*Mo* – Übung der Woche mit Diagramm",
+          "*Mi* – Coaching & Mannschaftsführung",
+          "*Fr* – Eltern & Verein",
+          "*So* – Klartext in einem Satz",
+          "*Di · Do · Sa* – Reels: kurz, direkt, umsetzbar"
+        ] },
+        { "kind": "cta", "title": "Bock auf\nbesseres Training?", "text": "Dann bist du hier richtig." }
+      ],
+      "caption": "Jugendtrainer? Amateurtrainer? Dann bist du hier richtig.\n\nCoach Mic heißt: Praxis statt Theorie. Übungen mit Diagramm, Coaching-Sätze, die ankommen, und Klartext zu Eltern, Spielzeit und Mannschaftsführung.\n\nKein Motivationsgerede. Nur das, was auf dem Platz funktioniert.\n\n👉 Welche Altersklasse trainierst du? Schreib’s in die Kommentare – danach richte ich die nächsten Übungen aus.",
+      "hashtags": ["jugendtrainer", "fußballtrainer", "jugendfußball", "fußballtraining", "coachmic"]
+    },
+    {
+      "id": "002-muede-vom-fussball",
+      "date": "2027-01-04", "time": "12:00",
+      "title": "Klartext: Müde vom Fußball, nicht vom Warten",
+      "pillar": "Klartext",
+      "slides": [
+        { "kind": "statement", "text": "Ein Training ist gut, wenn die Kinder *müde vom Fußball* sind – nicht vom Warten.", "size": 84, "sub": "Schlangen raus. Ballkontakte rein." }
+      ],
+      "caption": "Wie viele Kinder stehen bei dir gerade an, während eins dran ist?\n\nJede Minute in der Schlange ist eine Minute ohne Ball. Kleinere Gruppen, mehr Stationen, mehr Spielformen – dann stimmt am Ende auch die Müdigkeit.\n\nSpeichern & beim nächsten Trainingsplan dran denken.",
+      "hashtags": ["jugendfußball", "kinderfußball", "fußballtraining", "jugendtrainer", "coachmic"]
+    },
+    {
+      "id": "003-5-fehler-training",
+      "date": "2027-01-04", "time": "18:30",
+      "title": "5 Fehler, die dein Training ausbremsen",
+      "pillar": "Training",
+      "slides": [
+        { "kind": "cover", "kicker": "Training", "title": "5 Fehler, die dein Training *ausbremsen*", "sub": "Und wie du jeden davon bis zum nächsten Training abstellst." },
+        { "kind": "text", "n": "01", "title": "Lange Schlangen", "body": ["Sechs Kinder warten, eins ist dran. Das ist kein Training, das ist Anstehen.", "**Fix:** Mehr Stationen, kleinere Gruppen – maximal drei Spieler pro Ball."] },
+        { "kind": "text", "n": "02", "title": "Zu viel Reden", "body": ["Fünf Minuten Erklärung – und nach 30 Sekunden hört die Hälfte nicht mehr zu.", "**Fix:** In 30 Sekunden erklären, einmal vormachen, loslegen. Korrigiert wird im Spiel."] },
+        { "kind": "text", "n": "03", "title": "Übungen ohne Gegner", "body": ["Passen gegen Hütchen ist einfach. Im Spiel steht da aber ein Gegenspieler.", "**Fix:** So früh wie möglich Gegnerdruck rein – auch schon im Aufwärmen."] },
+        { "kind": "text", "n": "04", "title": "Kein Torabschluss", "body": ["Tore sind der Grund, warum Kinder Fußball spielen.", "**Fix:** Jede Spielform endet mit einem Abschluss – Minitor, Linie oder Großtor."] },
+        { "kind": "text", "n": "05", "title": "Alles gleichzeitig coachen", "body": ["Wer zehn Dinge korrigiert, verbessert keins.", "**Fix:** Ein Coaching-Schwerpunkt pro Einheit. Den aber konsequent."] },
+        { "kind": "cta", "book": 2, "bookText": "52 Trainingseinheiten, die wirklich funktionieren – U8 bis U17" }
+      ],
+      "caption": "5 Fehler im Jugendtraining, die fast jeder Trainer macht – ich auch, früher.\n\n1️⃣ Lange Schlangen\n2️⃣ Zu viel Reden\n3️⃣ Übungen ohne Gegner\n4️⃣ Kein Torabschluss\n5️⃣ Alles gleichzeitig coachen\n\nWelcher Fehler passiert dir am häufigsten? Ehrlich sein 👇\n\n🔖 Speichern und vor dem nächsten Training nochmal durchwischen.",
+      "hashtags": ["fußballtraining", "jugendtrainer", "trainingsplanung", "jugendfußball", "fußballtrainer"]
+    },
+    {
+      "id": "004-saetze-streichen",
+      "date": "2027-01-06",
+      "title": "3 Sätze, die du am Spielfeldrand streichen solltest",
+      "pillar": "Coaching",
+      "slides": [
+        { "kind": "cover", "kicker": "Coaching", "title": "3 Sätze, die du am Spielfeldrand *streichen* solltest", "size": 96, "sub": "Und was du stattdessen sagst." },
+        { "kind": "compare", "title": "Satz 1", "bad": "„Konzentrier dich!“", "good": "„Schau vor der Ballannahme über die Schulter.“", "why": "Kinder wissen nicht, *wie* man sich konzentriert. Gib ihnen eine konkrete Handlung." },
+        { "kind": "compare", "title": "Satz 2", "bad": "„Lauf doch mal!“", "good": "„Nach dem Pass sofort in den freien Raum.“", "why": "Ein Auftrag mit Ziel schlägt jede Aufforderung." },
+        { "kind": "compare", "title": "Satz 3", "bad": "„Was war das denn?!“", "good": "„Was hast du gesehen? Was probierst du nächstes Mal?“", "why": "Fragen statt Vorwürfe – so lernen Spieler, selbst zu denken." },
+        { "kind": "text", "title": "Die Regel\ndahinter", "body": ["Jeder Zuruf braucht eine **Handlung**, die der Spieler sofort umsetzen kann.", "Schafft dein Satz das nicht: lieber schweigen."] },
+        { "kind": "cta", "book": 6, "bookText": "Jugendcoaching mit Wirkung – Persönlichkeiten formen, Vertrauen aufbauen" }
+      ],
+      "caption": "„Konzentrier dich!“ – hat noch nie einem Spieler geholfen.\n\nDie Regel: Jeder Zuruf braucht eine Handlung, die der Spieler sofort umsetzen kann. Alles andere ist Lärm.\n\nWelchen Satz hörst du am Spielfeldrand am häufigsten? 👇\n\n📤 Schick das deinem Co-Trainer.",
+      "hashtags": ["jugendtrainer", "coaching", "fußballtrainer", "jugendfußball", "trainertipps"]
+    },
+    {
+      "id": "005-nach-dem-spiel",
+      "date": "2027-01-08",
+      "title": "Eltern: Was dein Kind nach dem Spiel hören will",
+      "pillar": "Eltern",
+      "slides": [
+        { "kind": "cover", "kicker": "Für Eltern", "title": "Was dein Kind nach dem Spiel *wirklich* hören will", "size": 92 },
+        { "kind": "list", "title": "Auf der Heimfahrt\nbitte nicht:", "numbered": false, "items": [
+          "Spielanalyse vom Fahrersitz",
+          "Vergleiche mit Mitspielern",
+          "Kritik am Trainer oder am Schiri",
+          "„Warum hast du nicht …?“"
+        ] },
+        { "kind": "text", "title": "Stattdessen\nein Satz:", "size": 80, "body": ["**„Ich hab dir gern zugeschaut.“**", "Dann still sein. Wenn dein Kind reden will, redet es."] },
+        { "kind": "text", "title": "Warum das\nwirkt", "body": ["Nach dem Spiel ist der Kopf voll – egal ob Sieg oder Niederlage.", "Dein Kind braucht in dem Moment keinen zweiten Trainer. Es braucht Mama oder Papa."] },
+        { "kind": "list", "title": "Wenn du doch\nreden willst – frag:", "numbered": false, "items": [
+          "Was hat dir heute Spaß gemacht?",
+          "Was hast du ausprobiert?",
+          "Worauf freust du dich im nächsten Training?"
+        ] },
+        { "kind": "cta", "title": "Schick das in deine Elterngruppe.", "size": 70, "book": 5, "bookText": "Mehr Ruhe am Spielfeldrand – Elternarbeit, Spielzeit, Konflikte" }
+      ],
+      "caption": "Die Heimfahrt nach dem Spiel ist für viele Kinder der anstrengendste Teil des Wochenendes.\n\nEin Satz reicht: „Ich hab dir gern zugeschaut.“ Und dann zuhören statt analysieren.\n\nTrainer: Schickt das in eure Elterngruppe. Eltern: Speichert es euch fürs nächste Wochenende.",
+      "hashtags": ["fußballeltern", "jugendfußball", "kinderfußball", "elternsein", "coachmic"]
+    },
+    {
+      "id": "006-puenktlichkeit",
+      "date": "2027-01-10",
+      "title": "Klartext: Pünktlichkeit ist der Eintrittspreis",
+      "pillar": "Klartext",
+      "slides": [
+        { "kind": "statement", "text": "Pünktlichkeit ist keine Tugend. Sie ist der *Eintrittspreis*.", "sub": "Wer Verlässlichkeit von Spielern will, lebt sie als Trainer vor." }
+      ],
+      "caption": "Wer als Trainer fünf Minuten zu spät kommt, braucht über Pünktlichkeit nicht zu reden.\n\nRegeln gelten zuerst für den, der sie aufstellt.\n\nWie handhabst du Verspätungen in deinem Team? 👇",
+      "hashtags": ["mannschaftsführung", "jugendtrainer", "fußballtrainer", "teamgeist", "coachmic"]
+    },
+    {
+      "id": "007-rondo-4-gegen-2",
+      "date": "2027-01-11",
+      "title": "Übung: Rondo 4 gegen 2 richtig coachen",
+      "pillar": "Übungen",
+      "slides": [
+        { "kind": "cover", "kicker": "Übung der Woche", "title": "Rondo\n4 gegen 2 –\n*richtig* coachen", "sub": "Die Übung kennt jeder. Die Coachingpunkte machen den Unterschied." },
+        { "kind": "drill", "title": "Aufbau", "meta": ["U10–U19", "10×10 m", "4 × 4 Min.", "6 Spieler"],
+          "diagram": { "h": 62, "items": [
+            { "t": "zone", "x": 22, "y": 4, "w": 56, "h": 54, "fill": true },
+            { "t": "p", "x": 50, "y": 4, "team": "a" }, { "t": "p", "x": 78, "y": 31, "team": "a" },
+            { "t": "p", "x": 50, "y": 58, "team": "a" }, { "t": "p", "x": 22, "y": 31, "team": "a" },
+            { "t": "p", "x": 44, "y": 27, "team": "b" }, { "t": "p", "x": 57, "y": 36, "team": "b" },
+            { "t": "ball", "x": 53, "y": 6 },
+            { "t": "pass", "from": [52, 7], "to": [75, 29] }, { "t": "pass", "from": [76, 34], "to": [53, 56] },
+            { "t": "run", "from": [46, 25], "to": [62, 18] }
+          ] },
+          "points": ["4 Spieler außen halten den Ball, 2 Verteidiger jagen ihn", "Ballgewinn oder Ball raus: Verteidiger tauscht mit dem Fehlerspieler"] },
+        { "kind": "list", "title": "3 Coaching-\npunkte", "items": [
+          "*Offene Körperstellung:* mit dem richtigen Fuß annehmen, Blick ins Feld",
+          "*Vor dem Ball schauen:* Wo geht der nächste Pass hin?",
+          "*Kontakte begrenzen:* erst 3, dann 2, dann 1 Kontakt"
+        ] },
+        { "kind": "list", "title": "Varianten", "numbered": false, "items": [
+          "10 Pässe in Folge = 1 Punkt",
+          "Feld kleiner machen = mehr Druck",
+          "Pass durch die zwei Verteidiger = doppelter Punkt",
+          "Für Jüngere: 5 gegen 2 statt 4 gegen 2"
+        ] },
+        { "kind": "cta", "book": 2, "bookText": "52 Trainingseinheiten mit Coachingpunkten und Spielformen" }
+      ],
+      "caption": "Rondo 4 gegen 2 – kennt jeder, wird aber oft nur „laufen gelassen“.\n\nDie drei Coachingpunkte, die ich setze:\n✅ Offene Körperstellung\n✅ Vor dem Ball schauen\n✅ Kontakte begrenzen\n\nAb welchem Alter spielst du Rondos? 👇\n\n🔖 Speichern für dein nächstes Aufwärmen.",
+      "hashtags": ["fußballübungen", "rondo", "fußballtraining", "jugendtrainer", "trainingsübung"]
+    },
+    {
+      "id": "008-kabinenansprache",
+      "date": "2027-01-13",
+      "title": "Die Kabinenansprache in 3 Sätzen",
+      "pillar": "Coaching",
+      "slides": [
+        { "kind": "cover", "kicker": "Mannschaftsführung", "title": "Die Kabinen-\nansprache in\n*3 Sätzen*", "sub": "Vor dem Spiel hört niemand eine Zehn-Minuten-Rede." },
+        { "kind": "list", "title": "Die Formel", "items": [
+          "*Ein Lob:* Was wir letzte Woche gut gemacht haben",
+          "*Ein Fokus:* Die eine Sache, auf die es heute ankommt",
+          "*Ein Auftrag:* Was jeder in der ersten Aktion tut"
+        ] },
+        { "kind": "text", "title": "Beispiel", "body": [
+          "„Letzte Woche haben wir nach Ballverlust sofort Druck gemacht – stark.“",
+          "„Heute geht’s um eins: Wir spielen den ersten Pass nach vorn.“",
+          "„Erste Aktion: Jeder fordert den Ball. Los geht’s.“"
+        ] },
+        { "kind": "text", "title": "Warum es\nfunktioniert", "body": ["Drei Sätze kann sich jeder merken – auch mit Puls 150.", "Taktik gehört ins Training. In der Kabine geht’s um Klarheit."] },
+        { "kind": "cta", "book": 1, "bookText": "Für alle, die mehr sein wollen als ein Trainer – der ehrliche Guide" }
+      ],
+      "caption": "Lob. Fokus. Auftrag. Mehr braucht keine Kabinenansprache.\n\nAlles, was du vor dem Spiel länger erklärst, hättest du im Training erklären müssen.\n\nWie lang ist deine Ansprache vor dem Spiel? ⏱️👇",
+      "hashtags": ["mannschaftsführung", "fußballtrainer", "jugendtrainer", "coaching", "amateurfußball"]
+    },
+    {
+      "id": "009-spielzeit-fair",
+      "date": "2027-01-15",
+      "title": "Spielzeit fair verteilen – mein System",
+      "pillar": "Eltern & Verein",
+      "slides": [
+        { "kind": "cover", "kicker": "Verein & Eltern", "title": "Spielzeit fair verteilen – *mein System*", "sub": "Weniger Diskussionen. Mehr Vertrauen." },
+        { "kind": "text", "title": "Das Problem", "body": ["Am Saisonende hat einer 900 Minuten gespielt, ein anderer 150.", "Meistens nicht mit Absicht – sondern weil niemand mitzählt."] },
+        { "kind": "list", "title": "Das System", "fs": 35, "items": [
+          "*Minutenliste führen:* nach jedem Spiel zwei Minuten Aufwand",
+          "*Vorher festlegen:* Mindestspielzeit pro Spieler",
+          "*Wechsel planen,* nicht aus dem Bauch entscheiden",
+          "*Transparent machen:* Spieler und Eltern kennen die Regel"
+        ] },
+        { "kind": "text", "title": "Und die\nLeistung?", "body": ["Im Kinderfußball: gleiche Spielzeit. Punkt.", "In der älteren Jugend darf Leistung zählen – aber nach Kriterien, die jeder kennt: Training, Einsatz, Verhalten."] },
+        { "kind": "list", "title": "Was sich\nändert", "numbered": false, "items": [
+          "Weniger Diskussionen mit Eltern",
+          "Spieler wissen, woran sie sind",
+          "Du triffst Entscheidungen, die du begründen kannst"
+        ] },
+        { "kind": "cta", "book": 5, "bookText": "Mehr Ruhe am Spielfeldrand – Spielzeit, Elternarbeit, Konflikte" }
+      ],
+      "caption": "Die meisten Diskussionen mit Eltern drehen sich um eins: Spielzeit.\n\nMein Gegenmittel ist simpel – eine Minutenliste und klare Regeln, die jeder vorher kennt.\n\nFührst du eine Minutenliste? Ja / Nein 👇",
+      "hashtags": ["jugendfußball", "fußballeltern", "jugendtrainer", "spielzeit", "vereinsleben"]
+    },
+    {
+      "id": "010-ballkontakte",
+      "date": "2027-01-17",
+      "title": "Klartext: Kinder brauchen Ballkontakte",
+      "pillar": "Klartext",
+      "slides": [
+        { "kind": "statement", "text": "Kinder brauchen keine Tabelle. Sie brauchen *Ballkontakte*.", "sub": "Kleine Teams. Kleine Felder. Viele Tore." }
+      ],
+      "caption": "Im Kinderfußball entscheidet nicht der Tabellenplatz über die Entwicklung, sondern wie oft jedes Kind den Ball hat.\n\nKleine Teams, kleine Felder, viele Tore.\n\nEinverstanden oder nicht? 👇",
+      "hashtags": ["kinderfußball", "jugendfußball", "funino", "fußballtraining", "coachmic"]
+    },
+    {
+      "id": "011-1gegen1-minitore",
+      "date": "2027-01-18",
+      "title": "Übung: 1 gegen 1 auf zwei Minitore (Halle)",
+      "pillar": "Übungen",
+      "slides": [
+        { "kind": "cover", "kicker": "Übung der Woche", "title": "1 gegen 1 auf\n*zwei Minitore*", "sub": "Ideal für die Halle in der Winterpause." },
+        { "kind": "drill", "title": "Aufbau", "meta": ["U8–U15", "15×20 m", "max. 15 Sek. pro Duell", "2 Teams"],
+          "diagram": { "h": 60, "items": [
+            { "t": "goal", "x": 2, "y": 16, "w": 9, "v": true }, { "t": "goal", "x": 2, "y": 44, "w": 9, "v": true },
+            { "t": "goal", "x": 98, "y": 16, "w": 9, "v": true }, { "t": "goal", "x": 98, "y": 44, "w": 9, "v": true },
+            { "t": "p", "x": 50, "y": 4, "team": "n", "label": "T" },
+            { "t": "p", "x": 26, "y": 30, "team": "a" }, { "t": "p", "x": 74, "y": 30, "team": "b" },
+            { "t": "p", "x": 40, "y": 57, "team": "a" }, { "t": "p", "x": 46, "y": 57, "team": "a" },
+            { "t": "p", "x": 54, "y": 57, "team": "b" }, { "t": "p", "x": 60, "y": 57, "team": "b" },
+            { "t": "pass", "from": [49, 7], "to": [30, 27] },
+            { "t": "dribble", "from": [29, 31], "to": [60, 22] },
+            { "t": "shot", "from": [62, 20], "to": [95, 16] },
+            { "t": "run", "from": [71, 31], "to": [62, 26] }
+          ] },
+          "points": ["Trainer spielt den Ball ein – beide starten", "Tor auf eins der zwei gegnerischen Minitore", "Tor oder Ball raus: nächstes Paar"] },
+        { "kind": "list", "title": "Coaching-\npunkte", "items": [
+          "*Angreifer:* mit Tempo auf den Verteidiger zu – nicht abwarten",
+          "*Angreifer:* Körpertäuschung, dann Richtungswechsel",
+          "*Verteidiger:* seitlich stellen und auf eine Seite lenken"
+        ] },
+        { "kind": "list", "title": "Varianten", "numbered": false, "items": [
+          "Nach 5 Sekunden kommt ein zweiter Angreifer dazu",
+          "Tor mit dem schwachen Fuß zählt doppelt",
+          "Turniermodus: Wer gewinnt, bleibt drin"
+        ] },
+        { "kind": "cta", "book": 4, "bookText": "Kinderfußball neu denken – Spielformen und Coaching für G- bis E-Jugend" }
+      ],
+      "caption": "Winterpause, Halle, wenig Platz? Diese Übung geht immer.\n\n1 gegen 1 auf zwei Minitore: Der Angreifer muss sich entscheiden, der Verteidiger muss lenken. Viele Duelle, viele Tore, kaum Wartezeit.\n\n🔖 Speichern fürs nächste Hallentraining.\n\nWelche Hallenübung funktioniert bei dir am besten? 👇",
+      "hashtags": ["hallentraining", "fußballübungen", "1gegen1", "kinderfußball", "jugendtrainer"]
+    },
+    {
+      "id": "012-feedback",
+      "date": "2027-01-20",
+      "title": "„Gut gemacht“ ist kein Feedback",
+      "pillar": "Coaching",
+      "slides": [
+        { "kind": "cover", "kicker": "Coaching", "title": "„Gut gemacht“ ist *kein* Feedback.", "sub": "So gibst du Rückmeldungen, mit denen Spieler etwas anfangen können." },
+        { "kind": "compare", "title": "Lob", "badLabel": "Unklar", "goodLabel": "Konkret", "bad": "„Gut gemacht!“", "good": "„Gut, wie du vor der Annahme geschaut hast.“", "why": "Konkretes Lob sagt dem Spieler, *was* er wiederholen soll." },
+        { "kind": "compare", "title": "Kritik", "badLabel": "Unklar", "goodLabel": "Konkret", "bad": "„Das war schlecht.“", "good": "„Der Pass kam zu spät. Spiel ihn, bevor der Verteidiger da ist.“", "why": "Konkrete Kritik ist eine Anleitung – keine Abwertung." },
+        { "kind": "list", "title": "Die Feedback-\nRegel", "items": [
+          "*Konkret:* Welche Aktion genau?",
+          "*Zeitnah:* direkt nach der Situation – nicht erst nach dem Training",
+          "*Kurz:* Ein Satz reicht"
+        ] },
+        { "kind": "cta", "book": 6, "bookText": "Jugendcoaching mit Wirkung – Jugendliche wirklich erreichen" }
+      ],
+      "caption": "„Gut gemacht!“ fühlt sich nett an – bringt aber nichts. Der Spieler weiß nicht, was genau er wiederholen soll.\n\nKonkret. Zeitnah. Kurz.\n\nTest fürs nächste Training: Wie oft sagst du „gut gemacht“ ohne zu sagen, was gut war? 😄👇",
+      "hashtags": ["coaching", "jugendtrainer", "feedback", "fußballtrainer", "trainertipps"]
+    },
+    {
+      "id": "013-3gegen3",
+      "date": "2027-01-22",
+      "title": "Warum 3 gegen 3 mehr bringt als 7 gegen 7",
+      "pillar": "Kinderfußball",
+      "slides": [
+        { "kind": "cover", "kicker": "Kinderfußball", "title": "Warum 3 gegen 3 mehr bringt als *7 gegen 7*", "size": 96, "sub": "Für Trainer – und für Eltern, die sich über die kleinen Spielformen wundern." },
+        { "kind": "text", "title": "Rechne\nmal nach", "body": ["Ein Ball, 14 Kinder: Viele sind nur dabei.", "Ein Ball, 6 Kinder: Jeder ist ständig im Spiel."] },
+        { "kind": "list", "title": "Was kleine\nTeams bringen", "items": [
+          "Mehr Ballkontakte für jedes Kind",
+          "Mehr 1-gegen-1-Situationen",
+          "Mehr Torabschlüsse",
+          "Mehr Entscheidungen – und damit mehr Lernen"
+        ] },
+        { "kind": "drill", "title": "3 gegen 3 auf 4 Minitore", "meta": ["G- bis E-Jugend", "ca. 20×25 m", "ohne Torhüter"],
+          "diagram": { "h": 60, "items": [
+            { "t": "goal", "x": 2, "y": 14, "w": 9, "v": true }, { "t": "goal", "x": 2, "y": 46, "w": 9, "v": true },
+            { "t": "goal", "x": 98, "y": 14, "w": 9, "v": true }, { "t": "goal", "x": 98, "y": 46, "w": 9, "v": true },
+            { "t": "p", "x": 22, "y": 18, "team": "a" }, { "t": "p", "x": 30, "y": 40, "team": "a" }, { "t": "p", "x": 46, "y": 28, "team": "a" },
+            { "t": "p", "x": 60, "y": 22, "team": "b" }, { "t": "p", "x": 66, "y": 42, "team": "b" }, { "t": "p", "x": 80, "y": 30, "team": "b" },
+            { "t": "ball", "x": 48, "y": 31 },
+            { "t": "pass", "from": [44, 30], "to": [33, 39] }, { "t": "run", "from": [24, 20], "to": [44, 12] }
+          ] },
+          "points": ["Jedes Team greift zwei Minitore an", "Einwurf oder Eindribbeln – der Trainer bleibt draußen", "Nach 4 Minuten Pause, dann neue Paarung"] },
+        { "kind": "text", "title": "Für Eltern", "body": ["Kinderfußball ist kein Erwachsenenfußball in klein.", "Kleinere Teams heißen nicht „weniger Fußball“. Sie heißen: mehr Fußball für jedes einzelne Kind."] },
+        { "kind": "cta", "book": 4, "bookText": "Kinderfußball neu denken – Spielformen, Festivals, Rotation" }
+      ],
+      "caption": "„Warum spielen die nur 3 gegen 3?“ – höre ich am Spielfeldrand ständig.\n\nGanz einfach: weniger Kinder pro Ball = mehr Ballkontakte, mehr Duelle, mehr Tore, mehr Entscheidungen. Jedes Kind ist im Spiel.\n\nWie seht ihr die kleinen Spielformen im Kinderfußball? 👇",
+      "hashtags": ["kinderfußball", "funino", "jugendfußball", "fußballeltern", "fußballtraining"]
+    },
+    {
+      "id": "014-fehler-angst",
+      "date": "2027-01-24",
+      "title": "Klartext: Wer nur über Fehler redet, trainiert Angst",
+      "pillar": "Klartext",
+      "slides": [
+        { "kind": "statement", "text": "Wer nur über Fehler redet, trainiert *Angst*.", "sub": "Fehler gehören zum Lernen. Wer sie bestraft, bekommt Spieler, die nichts mehr probieren." }
+      ],
+      "caption": "Ein Spieler, der Angst vor Fehlern hat, spielt den sicheren Pass. Immer. Und entwickelt sich nicht.\n\nKorrigieren ja. Fehler bestrafen nein.\n\n📤 Teil das mit einem Trainer, der das hören sollte.",
+      "hashtags": ["jugendtrainer", "coaching", "fehlerkultur", "jugendfußball", "coachmic"]
+    },
+    {
+      "id": "015-umschalten",
+      "date": "2027-01-25",
+      "title": "Übung: Umschalten nach Ballgewinn",
+      "pillar": "Übungen",
+      "slides": [
+        { "kind": "cover", "kicker": "Übung der Woche", "title": "Umschalten nach *Ballgewinn*", "sub": "4 gegen 4 auf ein Großtor – mit Konter auf zwei Minitore." },
+        { "kind": "drill", "title": "Aufbau", "meta": ["U13–U19", "30×40 m", "4 × 5 Min.", "8 Spieler + TW"],
+          "diagram": { "h": 66, "items": [
+            { "t": "goal", "x": 50, "y": 1, "w": 16 }, { "t": "p", "x": 50, "y": 5, "team": "n", "label": "TW" },
+            { "t": "goal", "x": 22, "y": 65, "w": 9 }, { "t": "goal", "x": 78, "y": 65, "w": 9 },
+            { "t": "p", "x": 30, "y": 22, "team": "a" }, { "t": "p", "x": 52, "y": 30, "team": "a" }, { "t": "p", "x": 72, "y": 24, "team": "a" }, { "t": "p", "x": 46, "y": 46, "team": "a" },
+            { "t": "p", "x": 38, "y": 16, "team": "b" }, { "t": "p", "x": 60, "y": 18, "team": "b" }, { "t": "p", "x": 56, "y": 32, "team": "b" }, { "t": "p", "x": 70, "y": 40, "team": "b" },
+            { "t": "ball", "x": 58, "y": 34 },
+            { "t": "pass", "from": [57, 35], "to": [69, 39] },
+            { "t": "dribble", "from": [71, 42], "to": [76, 58] },
+            { "t": "shot", "from": [76, 59], "to": [78, 64] },
+            { "t": "run", "from": [52, 32], "to": [62, 38] }
+          ] },
+          "points": ["Grün greift das Großtor an, Weiß verteidigt", "Nach Ballgewinn kontert Weiß auf die Minitore", "Konter-Tor innerhalb von 8 Sekunden zählt doppelt"] },
+        { "kind": "list", "title": "Coaching-\npunkte", "items": [
+          "Nach Ballgewinn: erster Blick nach vorn",
+          "Ball schnell aus der Gefahrenzone – vertikal spielen",
+          "Grün nach Ballverlust: sofort Druck auf den Ball, 5 Sekunden lang"
+        ] },
+        { "kind": "list", "title": "Varianten", "numbered": false, "items": [
+          "Konter-Zeit auf 6 Sekunden verkürzen",
+          "Ein Joker spielt immer mit dem Team in Ballbesitz",
+          "Rollen nach jeder Runde tauschen"
+        ] },
+        { "kind": "cta", "book": 3, "bookText": "Entwicklung statt Zufall – strukturierte Nachwuchsentwicklung U8 bis U17" }
+      ],
+      "caption": "Die gefährlichsten Momente im Fußball sind die Sekunden nach einem Ballwechsel.\n\nDiese Spielform trainiert beides: schnell nach vorn nach Ballgewinn – und sofort Druck nach Ballverlust.\n\n🔖 Speichern für die Rückrundenvorbereitung.",
+      "hashtags": ["umschaltspiel", "fußballübungen", "fußballtraining", "jugendtrainer", "taktik"]
+    },
+    {
+      "id": "016-rueckrunde-checkliste",
+      "date": "2027-01-27",
+      "title": "Rückrunde: Checkliste für Trainer",
+      "pillar": "Coaching",
+      "slides": [
+        { "kind": "cover", "kicker": "Rückrunde", "title": "Bevor es wieder losgeht: *Checkliste*", "sub": "Für die Vorbereitung auf die Rückrunde." },
+        { "kind": "list", "title": "Sportlich", "fs": 36, "items": [
+          "Hinrunde ehrlich auswerten: 3 Stärken, 3 Baustellen",
+          "Einen Trainingsschwerpunkt für die Vorbereitung festlegen",
+          "Testspiele so planen, dass alle Spielzeit bekommen"
+        ] },
+        { "kind": "list", "title": "Mannschaft", "fs": 36, "items": [
+          "Einzelgespräche: 5 Minuten pro Spieler reichen",
+          "Rollen klären: Kapitän, Mannschaftsrat, Ansprechpartner",
+          "Regeln neu ansagen: Pünktlichkeit, Absagen, Handy"
+        ] },
+        { "kind": "list", "title": "Organisation", "fs": 36, "items": [
+          "Hallenzeiten und Platzbelegung klären",
+          "Trainingsplan für die ersten 4 Wochen grob festlegen",
+          "Elternabend oder Eltern-Nachricht vorbereiten"
+        ] },
+        { "kind": "text", "title": "Der wichtigste\nPunkt", "body": ["Sag deiner Mannschaft, *wofür* ihr die Rückrunde spielt.", "Ein klares Ziel – und zwar eins, das ihr selbst beeinflussen könnt."] },
+        { "kind": "cta", "book": 1, "bookText": "Der ehrliche Guide für Jugendtrainer im Vereinsalltag" }
+      ],
+      "caption": "Die Rückrunde wird in der Vorbereitung gewonnen – oder verschenkt.\n\n9 Punkte, 3 Bereiche, ein Ziel. Hak sie vor dem ersten Training ab.\n\n🔖 Speichern & mit dem Trainerteam durchgehen.\n\nWann startet eure Vorbereitung? 👇",
+      "hashtags": ["rückrunde", "saisonvorbereitung", "jugendtrainer", "fußballtrainer", "amateurfußball"]
+    },
+    {
+      "id": "017-regeln-spielfeldrand",
+      "date": "2027-01-29",
+      "title": "5 Regeln für Eltern am Spielfeldrand",
+      "pillar": "Eltern",
+      "slides": [
+        { "kind": "cover", "kicker": "Für Eltern", "title": "5 Regeln für den *Spielfeldrand*", "sub": "Von einem Trainer. Mit Respekt." },
+        { "kind": "list", "title": "Die 5 Regeln", "fs": 34, "items": [
+          "Anfeuern ja – Anweisungen nein",
+          "Der Schiri ist oft selbst noch jung – und lernt auch",
+          "Applaus für gute Aktionen – auf beiden Seiten",
+          "Nach dem Spiel: erst Snack, dann Ruhe, dann vielleicht reden",
+          "Fragen zur Aufstellung? Gern – unter der Woche, nicht am Platz"
+        ] },
+        { "kind": "text", "title": "Warum", "body": ["Ein Kind kann nicht gleichzeitig auf den Trainer, die Eltern und das Spiel achten.", "Zwei Stimmen von außen heißt: Keine kommt an."] },
+        { "kind": "cta", "title": "Schick das in deine Elterngruppe.", "size": 70, "book": 5, "bookText": "Mehr Ruhe am Spielfeldrand – für Trainer und Eltern" }
+      ],
+      "caption": "Eltern sind die wichtigsten Fans – und manchmal die lautesten Co-Trainer. 😅\n\n5 Regeln, die das Wochenende für alle entspannter machen. Ohne erhobenen Zeigefinger.\n\nTrainer: Ab in die Elterngruppe damit. Welche Regel fehlt noch? 👇",
+      "hashtags": ["fußballeltern", "jugendfußball", "kinderfußball", "spielfeldrand", "fairplay"]
+    },
+    {
+      "id": "018-talent-training",
+      "date": "2027-01-31",
+      "title": "Klartext: Talent und Training",
+      "pillar": "Klartext",
+      "slides": [
+        { "kind": "statement", "text": "Talent entscheidet, wo einer *startet*. Training entscheidet, wo er *ankommt*.", "size": 82, "sub": "Entwicklung statt Zufall." }
+      ],
+      "caption": "Wer mit zwölf der Beste ist, hat einen Vorsprung – keine Garantie.\n\nDeine Aufgabe als Trainer: alle entwickeln. Nicht nur die, die heute schon vorne sind.\n\nWas zählt für dich mehr: Talent oder Trainingsfleiß? 👇",
+      "hashtags": ["spielerentwicklung", "jugendfußball", "talent", "jugendtrainer", "coachmic"]
+    }
+  ]
+}

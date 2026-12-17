@@ -1,0 +1,202 @@
+{
+  "reels": [
+    {
+      "id": "r01-30-sekunden-regel", "date": "2027-01-05", "pillar": "Training",
+      "title": "Die 30-Sekunden-Regel beim Erklären",
+      "audio": "ruhiger Trending-Beat aus der Instagram-Audiothek, leise",
+      "beats": [
+        { "hook": true, "title": "Erklärst du Übungen länger als *30 Sekunden?*", "sec": 3 },
+        { "title": "Dann hat die Hälfte schon *abgeschaltet.*", "sec": 2.5 },
+        { "n": "1", "title": "Ziel der Übung in *einem Satz*", "sec": 2.5 },
+        { "n": "2", "title": "*Einmal* vormachen", "sec": 2.2 },
+        { "n": "3", "title": "Loslegen – korrigiert wird *im Spiel*", "sec": 2.8 },
+        { "title": "Kinder lernen Fußball durch *Spielen*.", "text": "Nicht durch Zuhören.", "sec": 3 },
+        { "title": "Folge für mehr *Praxis.*", "text": "Jede Woche Übungen und Coaching-Tipps.", "sec": 2.5 }
+      ],
+      "caption": "Die 30-Sekunden-Regel: Ziel in einem Satz, einmal vormachen, loslegen. Korrigiert wird im Spiel.\n\nWie lange erklärst du deine Übungen? Ehrlich 👇",
+      "hashtags": ["jugendtrainer", "fußballtraining", "trainertipps", "kinderfußball", "coachmic"]
+    },
+    {
+      "id": "r02-training-langweilig", "date": "2027-01-07", "pillar": "Training",
+      "title": "Dein Training ist zu langweilig, wenn …",
+      "audio": "Trending-Sound mit klarem Beat – Schnitt auf den Beat legen",
+      "beats": [
+        { "hook": true, "title": "Dein Training ist zu *langweilig*, wenn …", "sec": 2.5 },
+        { "n": "1", "title": "… mehr als 3 Kinder an *einem Ball* anstehen", "sec": 2.5 },
+        { "n": "2", "title": "… nach 20 Minuten noch *kein Tor* gefallen ist", "sec": 2.5 },
+        { "n": "3", "title": "… du mehr *redest*, als sie spielen", "sec": 2.5 },
+        { "n": "4", "title": "… jede Übung *ohne Gegner* läuft", "sec": 2.5 },
+        { "title": "Wie viele Punkte treffen *bei dir* zu?", "text": "Schreib die Zahl in die Kommentare.", "sec": 3 }
+      ],
+      "caption": "4 Warnsignale für ein langweiliges Training. Wie viele treffen bei dir zu? Zahl in die Kommentare – keine Ausreden 😄",
+      "hashtags": ["fußballtraining", "jugendtrainer", "kinderfußball", "trainingsplanung", "fußballtrainer"]
+    },
+    {
+      "id": "r03-eltern-job", "date": "2027-01-09", "pillar": "Eltern",
+      "title": "Eltern am Spielfeldrand: Das ist euer Job",
+      "audio": "emotionaler, ruhiger Trending-Sound",
+      "beats": [
+        { "hook": true, "kicker": "Für Eltern", "title": "Am Spielfeldrand ist *das* euer Job:", "sec": 3 },
+        { "title": "Nicht: *coachen.*", "sec": 2 },
+        { "title": "Nicht: den Schiri *bewerten.*", "sec": 2.2 },
+        { "title": "Sondern: *da sein.*", "text": "Anfeuern. Applaudieren. Stolz sein.", "sec": 3 },
+        { "title": "Und nach dem Spiel ein Satz:", "text": "„Ich hab dir gern zugeschaut.“", "sec": 3.5 },
+        { "title": "Schick das in deine *Elterngruppe.*", "sec": 2.5 }
+      ],
+      "caption": "Eltern am Spielfeldrand haben einen einzigen Job – und der ist schöner als Coachen. ❤️⚽\n\nSchick das in eure Elterngruppe.",
+      "hashtags": ["fußballeltern", "jugendfußball", "kinderfußball", "elternsein", "spielfeldrand"]
+    },
+    {
+      "id": "r04-rondo", "date": "2027-01-12", "pillar": "Übungen",
+      "title": "Rondo 4 gegen 2 kurz erklärt",
+      "audio": "schneller Trending-Beat",
+      "beats": [
+        { "hook": true, "kicker": "Übung", "title": "Eine Passübung, die *immer* funktioniert:", "sec": 2.8 },
+        { "title": "*Rondo* 4 gegen 2", "text": "4 außen, 2 innen, 10×10 Meter.",
+          "diagram": { "h": 62, "items": [
+            { "t": "zone", "x": 22, "y": 4, "w": 56, "h": 54, "fill": true },
+            { "t": "p", "x": 50, "y": 4, "team": "a" }, { "t": "p", "x": 78, "y": 31, "team": "a" },
+            { "t": "p", "x": 50, "y": 58, "team": "a" }, { "t": "p", "x": 22, "y": 31, "team": "a" },
+            { "t": "p", "x": 44, "y": 27, "team": "b" }, { "t": "p", "x": 57, "y": 36, "team": "b" },
+            { "t": "pass", "from": [52, 7], "to": [75, 29] }, { "t": "pass", "from": [76, 34], "to": [53, 56] }
+          ] }, "sec": 3.5 },
+        { "title": "Ballgewinn = *Wechsel*", "text": "Der Verteidiger tauscht mit dem, der den Fehler gemacht hat.", "sec": 3 },
+        { "title": "Coaching: *offene Körperstellung*", "text": "Mit dem richtigen Fuß annehmen, Blick ins Feld.", "sec": 3 },
+        { "title": "Steigerung: *3 → 2 → 1* Kontakt", "sec": 2.5 },
+        { "title": "*Speichern* fürs nächste Training.", "sec": 2.2 }
+      ],
+      "caption": "Rondo 4 gegen 2 – Aufbau, Regel, Coachingpunkt, Steigerung. Mehr braucht’s nicht.\n\n🔖 Speichern fürs nächste Aufwärmen. Die ausführliche Version findest du im Feed.",
+      "hashtags": ["rondo", "fußballübungen", "fußballtraining", "jugendtrainer", "passspiel"]
+    },
+    {
+      "id": "r05-nicht-zuhoeren", "date": "2027-01-14", "pillar": "Coaching",
+      "title": "Warum deine Spieler nicht zuhören",
+      "audio": "Trending-Sound, leicht humorvoll",
+      "beats": [
+        { "hook": true, "title": "Warum deine Spieler *nicht zuhören:*", "sec": 2.5 },
+        { "n": "1", "title": "Du redest *zu lange.*", "text": "Fix: 30 Sekunden, dann spielen.", "sec": 3 },
+        { "n": "2", "title": "Hinter dir ist der *Nachbarplatz.*", "text": "Fix: Stell dich so hin, dass *du* zur Ablenkung schaust – nicht sie.", "sec": 3.5 },
+        { "n": "3", "title": "Der Ball ist noch *am Fuß.*", "text": "Fix: Ball unter die Sohle oder in die Hände.", "sec": 3.2 },
+        { "title": "Klingt klein. Macht einen *riesigen Unterschied.*", "sec": 2.8 },
+        { "title": "Folge für mehr *Praxis-Tipps.*", "sec": 2.2 }
+      ],
+      "caption": "Punkt 2 hat bei mir am meisten verändert. 😅 Dreh dich so, dass du zur Ablenkung schaust – nicht deine Spieler.\n\nWelcher Punkt trifft bei dir zu? 👇",
+      "hashtags": ["jugendtrainer", "coaching", "trainertipps", "fußballtrainer", "kinderfußball"]
+    },
+    {
+      "id": "r06-halle-1gegen1", "date": "2027-01-16", "pillar": "Übungen",
+      "title": "Hallenübung: 1 gegen 1 auf zwei Minitore",
+      "audio": "schneller Trending-Beat",
+      "beats": [
+        { "hook": true, "kicker": "Winterpause", "title": "Halle, wenig Platz? *Diese Übung* geht immer.", "sec": 3 },
+        { "title": "1 gegen 1 auf *zwei Minitore*",
+          "diagram": { "h": 60, "items": [
+            { "t": "goal", "x": 2, "y": 16, "w": 9, "v": true }, { "t": "goal", "x": 2, "y": 44, "w": 9, "v": true },
+            { "t": "goal", "x": 98, "y": 16, "w": 9, "v": true }, { "t": "goal", "x": 98, "y": 44, "w": 9, "v": true },
+            { "t": "p", "x": 50, "y": 4, "team": "n", "label": "T" },
+            { "t": "p", "x": 26, "y": 30, "team": "a" }, { "t": "p", "x": 74, "y": 30, "team": "b" },
+            { "t": "pass", "from": [49, 7], "to": [30, 27] },
+            { "t": "dribble", "from": [29, 31], "to": [60, 22] },
+            { "t": "shot", "from": [62, 20], "to": [95, 16] }
+          ] }, "sec": 3.5 },
+        { "title": "Trainer spielt ein – *beide starten.*", "sec": 2.5 },
+        { "title": "Angreifer: *mit Tempo* drauf.", "text": "Täuschen, Richtung wechseln, abschließen.", "sec": 3 },
+        { "title": "Verteidiger: *seitlich stellen*, auf eine Seite lenken.", "sec": 3 },
+        { "title": "*Speichern* fürs Hallentraining.", "sec": 2.2 }
+      ],
+      "caption": "Die Hallenübung für die Winterpause: 1 gegen 1 auf zwei Minitore. Viele Duelle, viele Tore, kaum Wartezeit.\n\n🔖 Speichern. Ausführlich mit Varianten am Montag im Feed.",
+      "hashtags": ["hallentraining", "fußballübungen", "1gegen1", "kinderfußball", "winterpause"]
+    },
+    {
+      "id": "r07-kapitaen", "date": "2027-01-19", "pillar": "Mannschaftsführung",
+      "title": "Was ein guter Kapitän wirklich macht",
+      "audio": "epischer, ruhiger Trending-Sound",
+      "beats": [
+        { "hook": true, "title": "Dein Kapitän ist *nicht* der beste Spieler?", "sec": 2.8 },
+        { "title": "*Gut so.*", "sec": 1.8 },
+        { "title": "Ein guter Kapitän …", "sec": 1.8 },
+        { "n": "1", "title": "… geht nach einem Fehler als *Erster* zum Mitspieler", "sec": 3 },
+        { "n": "2", "title": "… redet mit dem Schiri – *ruhig*", "sec": 2.5 },
+        { "n": "3", "title": "… ist *pünktlich.* Immer.", "sec": 2.3 },
+        { "title": "Wähl den *Charakter.*", "text": "Nicht die meisten Tore.", "sec": 3 }
+      ],
+      "caption": "Die Binde gehört nicht automatisch dem besten Spieler – sondern dem, der die Mannschaft besser macht.\n\nNach welchen Kriterien wählt ihr euren Kapitän? 👇",
+      "hashtags": ["mannschaftsführung", "kapitän", "jugendfußball", "jugendtrainer", "teamgeist"]
+    },
+    {
+      "id": "r08-3gegen3", "date": "2027-01-21", "pillar": "Kinderfußball",
+      "title": "3 gegen 3 statt 7 gegen 7",
+      "audio": "Trending-Sound mit Beat",
+      "beats": [
+        { "hook": true, "kicker": "Kinderfußball", "title": "„Warum spielen die nur *3 gegen 3*?“", "sec": 2.8 },
+        { "title": "Ein Ball, 14 Kinder:", "text": "Viele sind nur dabei.", "sec": 2.5 },
+        { "title": "Ein Ball, 6 Kinder:", "text": "Jeder ist *ständig* im Spiel.", "sec": 2.5 },
+        { "title": "Mehr *Ballkontakte.* Mehr *Duelle.* Mehr *Tore.*", "sec": 3 },
+        { "title": "Kinderfußball ist kein Erwachsenen­fußball *in klein.*", "sec": 3 },
+        { "title": "Schick das den *Eltern* in deinem Team.", "sec": 2.5 }
+      ],
+      "caption": "Weniger Kinder pro Ball heißt nicht weniger Fußball – sondern mehr Fußball für jedes einzelne Kind.\n\nSchick das den Eltern, die sich über die kleinen Spielformen wundern.",
+      "hashtags": ["kinderfußball", "funino", "fußballeltern", "jugendfußball", "fußballtraining"]
+    },
+    {
+      "id": "r09-feedback", "date": "2027-01-23", "pillar": "Coaching",
+      "title": "„Gut gemacht“ ist kein Feedback",
+      "audio": "ruhiger Trending-Beat",
+      "beats": [
+        { "hook": true, "title": "„Gut gemacht!“ ist *kein* Feedback.", "sec": 2.8 },
+        { "kicker": "Statt", "title": "„Gut gemacht!“", "sec": 2 },
+        { "kicker": "Besser", "title": "„Gut, wie du vor der Annahme *geschaut* hast.“", "sec": 3.2 },
+        { "title": "Jetzt weiß der Spieler, *was* er wiederholen soll.", "sec": 3 },
+        { "title": "*Konkret.* *Zeitnah.* *Kurz.*", "text": "Das ist die ganze Regel.", "sec": 2.8 },
+        { "title": "Folge für mehr *Coaching-Tipps.*", "sec": 2.2 }
+      ],
+      "caption": "Konkretes Lob sagt dem Spieler, was er wiederholen soll. „Gut gemacht“ sagt ihm gar nichts.\n\nKonkret. Zeitnah. Kurz.",
+      "hashtags": ["coaching", "feedback", "jugendtrainer", "fußballtrainer", "trainertipps"]
+    },
+    {
+      "id": "r10-5-sekunden", "date": "2027-01-26", "pillar": "Taktik",
+      "title": "Ballverlust: Die nächsten 5 Sekunden",
+      "audio": "spannungsgeladener Trending-Sound",
+      "beats": [
+        { "hook": true, "title": "Ballverlust? Die nächsten *5 Sekunden* entscheiden.", "sec": 3 },
+        { "n": "1", "title": "Nächster Spieler: *sofort Druck* auf den Ball", "sec": 2.8 },
+        { "n": "2", "title": "Alle anderen: *Passwege zu*", "sec": 2.5 },
+        { "n": "3", "title": "Klappt’s nicht: zurück in die *Ordnung*", "sec": 2.8 },
+        { "title": "Im Training:", "text": "Nach jedem Ballverlust laut bis 5 zählen. Die Spieler lernen den Rhythmus.", "sec": 3.5 },
+        { "title": "*Speichern* für die Vorbereitung.", "sec": 2.2 }
+      ],
+      "caption": "Gegenpressing für Amateure: 5 Sekunden Vollgas nach Ballverlust – dann zurück in die Ordnung.\n\nTrainingstipp: Laut mitzählen. Klingt albern, wirkt.",
+      "hashtags": ["gegenpressing", "taktik", "fußballtraining", "jugendtrainer", "amateurfußball"]
+    },
+    {
+      "id": "r11-kabine", "date": "2027-01-28", "pillar": "Mannschaftsführung",
+      "title": "Kabinenansprache in 3 Sätzen",
+      "audio": "motivierender, aber ruhiger Trending-Sound",
+      "beats": [
+        { "hook": true, "title": "Die Kabinen­ansprache in *3 Sätzen:*", "sec": 2.8 },
+        { "n": "1", "title": "*Ein Lob*", "text": "Was wir letzte Woche gut gemacht haben.", "sec": 2.8 },
+        { "n": "2", "title": "*Ein Fokus*", "text": "Die eine Sache, auf die es heute ankommt.", "sec": 2.8 },
+        { "n": "3", "title": "*Ein Auftrag*", "text": "Was jeder in der ersten Aktion tut.", "sec": 2.8 },
+        { "title": "Taktik gehört ins *Training.*", "text": "In der Kabine geht’s um Klarheit.", "sec": 3 },
+        { "title": "Folge für mehr *Praxis.*", "sec": 2.2 }
+      ],
+      "caption": "Lob. Fokus. Auftrag. Drei Sätze kann sich jeder merken – auch mit Puls 150.\n\nTestet das am nächsten Spieltag und berichtet 👇",
+      "hashtags": ["mannschaftsführung", "kabinenansprache", "fußballtrainer", "jugendtrainer", "amateurfußball"]
+    },
+    {
+      "id": "r12-geburtsmonat", "date": "2027-01-30", "pillar": "Spielerentwicklung",
+      "title": "Der Geburtsmonat und das „Talent“",
+      "audio": "nachdenklicher Trending-Sound",
+      "beats": [
+        { "hook": true, "title": "Dein „Talent“ ist vielleicht nur *älter.*", "sec": 2.8 },
+        { "title": "Im Jugendfußball spielen Kinder nach *Jahrgang.*", "sec": 2.8 },
+        { "title": "Wer im *Januar* geboren ist, ist fast ein Jahr älter als das *Dezember*-Kind.", "sec": 3.5 },
+        { "title": "Mit 11 ist das ein *riesiger* Unterschied.", "text": "Größe. Kraft. Tempo.", "sec": 3 },
+        { "title": "Schau auf *Entscheidungen*, Technik und Lernbereitschaft.", "text": "Nicht nur auf Größe und Tempo.", "sec": 3.5 },
+        { "title": "Entwicklung statt *Zufall.*", "sec": 2.2 }
+      ],
+      "caption": "Viele „Talente“ sind einfach die Älteren im Jahrgang. Und viele Spätentwickler hören auf, bevor sie ihr Potenzial zeigen konnten.\n\nWorauf achtest du bei der Einschätzung deiner Spieler? 👇",
+      "hashtags": ["spielerentwicklung", "talentförderung", "jugendfußball", "jugendtrainer", "nachwuchsfußball"]
+    }
+  ]
+}
